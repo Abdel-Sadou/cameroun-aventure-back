@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"D:/cameroun-aventure/cmr-aventure-back/src/main/resources\")",
+      "Bash(mkdir -p \"D:/cameroun-aventure/cmr-aventure-back/src/main/java/com/camerounaventure/shared/entity\")",
+      "Bash(mkdir -p \"D:/cameroun-aventure/cmr-aventure-back/src/main/java/com/camerounaventure/shared/response\")",
+      "Bash(mkdir -p \"D:/cameroun-aventure/cmr-aventure-back/src/main/java/com/camerounaventure/shared/exception\")",
+      "Bash(mkdir -p \"D:/cameroun-aventure/cmr-aventure-back/src/main/java/com/camerounaventure/shared/util\")",
+      "Bash(gradle --version)",
+      "Bash(java --version)",
+      "Bash(mvn --version)",
+      "Bash(where scoop *)",
+      "Bash(where choco *)",
+      "Read(//c/Users/ABDEL/**)",
+      "Bash(/c/Users/ABDEL/.gradle/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1/bin/gradle --version)",
+      "Bash(/c/Users/ABDEL/.gradle/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1/bin/gradle wrapper *)"
+    ]
+  }
+}
