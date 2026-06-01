@@ -13,7 +13,8 @@
       "Bash(where choco *)",
       "Read(//c/Users/ABDEL/**)",
       "Bash(/c/Users/ABDEL/.gradle/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1/bin/gradle --version)",
-      "Bash(/c/Users/ABDEL/.gradle/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1/bin/gradle wrapper *)"
+      "Bash(/c/Users/ABDEL/.gradle/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1/bin/gradle wrapper *)",
+      "Bash(./gradlew compileJava *)"
     ]
   }
 }

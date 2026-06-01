@@ -1,6 +1,6 @@
-package com.camerounaventure.module.user.repository;
+package com.camerounaventure.module.auth.repository;
 
-import com.camerounaventure.module.user.entity.Role;
+import com.camerounaventure.module.auth.entity.Role;
 import com.camerounaventure.shared.enums.RoleName;
 import org.springframework.data.jpa.repository.JpaRepository;
 

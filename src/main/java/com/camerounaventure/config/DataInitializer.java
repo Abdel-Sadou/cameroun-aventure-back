@@ -1,8 +1,8 @@
 package com.camerounaventure.config;
 
-import com.camerounaventure.module.user.entity.Role;
+import com.camerounaventure.module.auth.entity.Role;
+import com.camerounaventure.module.auth.repository.RoleRepository;
 import com.camerounaventure.module.user.entity.User;
-import com.camerounaventure.module.user.repository.RoleRepository;
 import com.camerounaventure.module.user.repository.UserRepository;
 import com.camerounaventure.shared.enums.RoleName;
 import lombok.RequiredArgsConstructor;

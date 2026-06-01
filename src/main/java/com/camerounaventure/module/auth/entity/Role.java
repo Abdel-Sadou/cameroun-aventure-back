@@ -1,4 +1,4 @@
-package com.camerounaventure.module.user.entity;
+package com.camerounaventure.module.auth.entity;
 
 import com.camerounaventure.shared.enums.RoleName;
 import jakarta.persistence.*;
